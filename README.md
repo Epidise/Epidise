@@ -19,9 +19,9 @@ Epidise Healthcare Pvt. Ltd. is establishing the default digital layer for derma
 
 * **Aditya Gautam (CEO)**: Leads strategic expansion, specialist acquisition, and operational execution.
 * **Ishan Rastogi (CPO)**: Directs the design of dermatology workflows, user experience, and product systems architecture.
-* **Aryaman Bhardwaj (CTO)**: Oversees the full-stack technical infrastructure, backend systems, and core architecture scaling.
+
 
 ## Contact
 
 * **Website**: [www.epidise.com](http://www.epidise.com)
-* **Email**: adityagautam765@gmail.com | ishanrastogi26@gmail.com | bhardwajaryaman10@gmail.com
+* **Email**: adityagautam765@gmail.com | ishanrastogi26@gmail.com 
